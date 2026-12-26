@@ -13,7 +13,7 @@ UA = "TopikKhataDaily/1.0 (personal study digest)"
 FEEDS = json.load(open("feeds.txt", encoding="utf8"))
 PREVIEW = bool(os.environ.get("PREVIEW"))  # a trial run: writes preview.json, which the app never reads
 status = {"day": DAY, "model": MODEL, "feeds": {}, "notes": []}
-note = lambda s: (print(s), status["notes"].append(str(s)[:300]))
+def note(s): print(s, flush=True); status["notes"].append(str(s)[:300])
 
 def get(url, n=3_000_000, t=25):
     if not url.startswith(("https://", "http://127.")): raise ValueError("not https")
@@ -35,7 +35,8 @@ def feed(f):
         raw = get(url).lstrip(); out = []
         try: root = X.fromstring(raw)
         except X.ParseError:  # stray ampersands and control characters are common in feeds
-            t = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", raw.decode("utf8", "ignore"))
+            t = re.sub(r"&(?!(?:amp|lt|gt|quot|apos);)\w+;", lambda m: html.unescape(m[0]), raw.decode("utf8", "ignore"))
+            t = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", t)
             root = X.fromstring(re.sub(r"&(?!#?\w{1,8};)", "&amp;", t).encode())
         for e in root.iter():
             if e.tag.split("}")[-1] not in ("item", "entry"): continue
@@ -115,19 +116,21 @@ def write(a):
 <news>{src}</news>
 Return {{"t": short Bangla headline in your own words, "c": one of ["জাতীয়","অর্থনীতি","আন্তর্জাতিক","বাংলাদেশ ও বিশ্ব","পরিবেশ","জ্বালানি","বিজ্ঞান ও প্রযুক্তি","শিক্ষা","স্বাস্থ্য","কৃষি","শ্রমবাজার"], "s": {"the editorial's main argument, told as the paper's view" if ed else "summary"} in 2-3 Bangla sentences, "x": 3-6 exam facts in Bangla, each a complete statement that makes sense alone (never a bare name or date), with every number exactly as in the source, "p": the problem Bangladesh faces here, 1-2 sentences, "w": 2-4 ways forward, "g": international impact, 1-2 sentences}}.
 p, w and g may add careful general reasoning but no new facts or figures."""
-    for i in range(2):
-        d = ask(RULES, want + ("\nYour last answer copied the source. Rewrite fully in your own words." if i else ""))
+    fix = ""
+    for i in range(3):
+        d = ask(RULES, want + fix)
         if not isinstance(d, dict): return None
         o = dict(t=S(d.get("t"), 160), s=S(d.get("s")), x=L(d.get("x")), p=S(d.get("p"), 500), w=L(d.get("w"), 5), g=S(d.get("g"), 500), u=[[a["n"], a["l"]]])
         o["n" if ed else "c"] = a["n"] + ", সম্পাদকীয়" if ed else S(d.get("c"), 40) or "জাতীয়"
-        if not (o["t"] and o["s"] and o["x"] and o["p"] and o["w"]): continue
-        if copied(" ".join([o["s"], *o["x"]]), src): continue
+        if not (o["t"] and o["s"] and o["x"] and o["p"] and o["w"]): fix = "\nYour last answer left a field empty. Fill every field."; continue
+        if copied(" ".join([o["s"], *o["x"]]), src): fix = "\nYour last answer copied the source. Rewrite fully in your own words."; continue
         # a separate pass compares every statement with the source
-        c = ask(RULES, f"<news>{src}</news>\nCheck these numbered Bangla statements against the news text.\n" + "\n".join(f"{j}. {x}" for j, x in enumerate([o["t"], o["s"], *o["x"]])) + '\nReturn {"bad": [numbers of statements with a wrong or altered number, date, name or claim, or that the text does not support]}. Converting units such as million to লক্ষ is fine when the value is equal.')
+        c = ask(RULES, f"<news>{src}</news>\nCheck these numbered Bangla statements against the news text.\n" + "\n".join(f"{j}. {x}" for j, x in enumerate([o["t"], o["s"], *o["x"]])) + '\nReturn {"bad": [numbers of statements with a wrong or altered number, date, name or claim, or that the text does not support]}. Paraphrase, translation, transliteration, a shorter wording, naming the outlet as the speaker, and equal unit conversions (million to লক্ষ) are all fine: list only real factual errors.')
         bad = c.get("bad") if isinstance(c, dict) else None
         if not isinstance(bad, list): continue
         bad = {int(b) for b in bad if str(b).isdigit()}
-        if bad & {0, 1}: continue
+        if bad & {0, 1}:
+            fix = "\nA fact check found an error or unsupported claim in these lines of your last answer; correct them from the source: " + " / ".join(v for j, v in enumerate([o["t"], o["s"]]) if j in bad); continue
         o["x"] = [x for j, x in enumerate(o["x"], 2) if j not in bad]
         if bad: note(f"{len(bad)} facts removed: {a['t'][:50]}")
         if len(o["x"]) >= 2: return o
@@ -183,7 +186,10 @@ Each line is number|outlet|kind|title|summary. Return {"news": [16 pairs [number
     with ThreadPoolExecutor(3) as p: news = [x for x in p.map(write, N) if x][:10]; ed = [x for x in p.map(write, E) if x][:4]
     if len(news) < 4:
         note(f"only {len(news)} usable stories, no issue today"); raise SystemExit(1)
-    q = quiz(news + ed); tr, voc = language(news + ed)
+    def safe(f, empty):
+        try: return f(news + ed)
+        except Exception as e: note(f"{f.__name__} failed: {type(e).__name__}: {e}"); return empty
+    q = safe(quiz, []); tr, voc = safe(language, ([], []))
     json.dump(dict(d=DAY, v=1, news=news, ed=ed, tr=tr, voc=voc, q=q), open("preview.json" if PREVIEW else DAY + ".json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     if not PREVIEW: ix[DAY] = 1; json.dump(dict(sorted(ix.items())), open("index.json", "w"), indent=0)
     note(f"issue ready: news {len(news)}, editorials {len(ed)}, translation {len(tr)}, words {len(voc)}, quiz {len(q)}")

@@ -1,6 +1,5 @@
 [["প্রথম আলো","https://www.prothomalo.com/feed/","news"],
 ["bdnews24","https://bdnews24.com/?widgetName=rssfeed&widgetId=1150&getXmlFeed=true","news"],
-["The Daily Star","https://www.thedailystar.net/frontpage/rss.xml","news"],
 ["The Daily Star","https://www.thedailystar.net/business/rss.xml","news"],
 ["The Daily Star","https://www.thedailystar.net/opinion/editorial/rss.xml","ed"],
 ["The Business Standard","https://www.tbsnews.net/top-news/rss.xml","news"],
@@ -20,7 +19,4 @@
 ["The Business Standard","https://www.tbsnews.net/economy/rss.xml","news"],
 ["The Business Standard","https://www.tbsnews.net/bangladesh/rss.xml","news"],
 ["The Daily Star","https://www.thedailystar.net/news/bangladesh/rss.xml","news"],
-["বাসস","https://www.bssnews.net/rss/rss.xml","news"],
-["ঢাকা পোস্ট","https://www.dhakapost.com/rss/rss.xml","news"],
-["রাইজিংবিডি","https://www.risingbd.com/rss/rss.xml","news"],
-["বাংলানিউজ২৪","https://www.banglanews24.com/rss/rss.xml","news"]]
+["ঢাকা পোস্ট","https://www.dhakapost.com/rss/rss.xml","news"]]
