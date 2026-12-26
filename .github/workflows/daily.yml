@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["generate.py", ".github/workflows/daily.yml"]
+    paths: ["generate.py", "feeds.txt", ".github/workflows/daily.yml"]
 permissions:
   contents: write
 concurrency: daily
@@ -22,6 +22,7 @@ jobs:
         env:
           SCOPE_API_KEY: ${{ secrets.SCOPE_API_KEY }}
           MODEL: ${{ vars.MODEL || 'deepseek-v4-pro' }}
+          PREVIEW: ${{ github.event_name == 'push' && '1' || '' }}
       - name: Save
         if: always()
         run: |
