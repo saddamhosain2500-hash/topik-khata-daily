@@ -1,0 +1,33 @@
+name: দৈনিক সংখ্যা
+on:
+  schedule:
+    - cron: "38 0 * * *" # ঢাকা সময় সকাল ৬:৩৮
+    - cron: "38 3 * * *" # ৯:৩৮, আগেরটা ব্যর্থ হলে
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["generate.py", ".github/workflows/daily.yml"]
+permissions:
+  contents: write
+concurrency: daily
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python generate.py
+        env:
+          SCOPE_API_KEY: ${{ secrets.SCOPE_API_KEY }}
+          MODEL: ${{ vars.MODEL || 'deepseek-v4-pro' }}
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- '*.json'
+          git diff --cached --quiet && exit 0
+          git commit -m "সংখ্যা $(TZ=Asia/Dhaka date +%F)"
+          git pull --rebase && git push
