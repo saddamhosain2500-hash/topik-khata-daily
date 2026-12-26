@@ -1,0 +1,37 @@
+{
+ "day": "2026-12-26",
+ "model": "deepseek-v4-pro",
+ "feeds": {
+  "The Business Standard": 20,
+  "Dhaka Tribune": "HTTPError: HTTP Error 403: Forbidden",
+  "New Age": "HTTPError: HTTP Error 403: Forbidden",
+  "প্রথম আলো": 45,
+  "bdnews24": "ParseError: not well-formed (invalid token): line 8, column 46",
+  "বাংলা ট্রিবিউন": "HTTPError: HTTP Error 403: Forbidden",
+  "যুগান্তর": "HTTPError: HTTP Error 403: Forbidden",
+  "কালের কণ্ঠ": "HTTPError: HTTP Error 403: Forbidden",
+  "ইত্তেফাক": "HTTPError: HTTP Error 403: Forbidden",
+  "সমকাল": "HTTPError: HTTP Error 403: Forbidden",
+  "BBC World": 18,
+  "The Financial Express": "HTTPError: HTTP Error 404: Not Found",
+  "Al Jazeera": 25,
+  "The Guardian": 23,
+  "BBC বাংলা": 9,
+  "NPR": 4,
+  "জাগো নিউজ": 100,
+  "France 24": 24,
+  "The Daily Star": 0,
+  "UN News": "ParseError: not well-formed (invalid token): line 1, column 0",
+  "The Hindu": 38,
+  "The Guardian (সম্পাদকীয়)": 1,
+  "The Diplomat": 2,
+  "The Hindu (সম্পাদকীয়)": 4,
+  "The Daily Star (সম্পাদকীয়)": 3,
+  "DW": 6
+ },
+ "notes": [
+  "211 stories from 15 feeds",
+  "quiz kept 0/12",
+  "issue ready: news 10, editorials 2, translation 10, words 15, quiz 0"
+ ]
+}
