@@ -1,46 +1,8 @@
 {
  "day": "2026-12-27",
  "model": "deepseek-v4-pro",
- "feeds": {
-  "The Business Standard · /top-news/rss.xml": 20,
-  "BBC World · /news/world/rss.xml": 24,
-  "The Daily Star · /business/rss.xml": 10,
-  "bdnews24 · /": "ParseError: not well-formed (invalid token): line 34, column 84",
-  "প্রথম আলো · /feed/": 60,
-  "BBC বাংলা · /bengali/rss.xml": 8,
-  "The Guardian · /world/rss": 33,
-  "UN News · /feed/subscribe/en/news/all/rss.xml": 1,
-  "France 24 · /en/rss": 24,
-  "DW · /rdf/rss-en-world": 10,
-  "NPR · /1004/rss.xml": 6,
-  "The Hindu · /news/international/feeder/default.rss": 37,
-  "Al Jazeera · /xml/rss/all.xml": 25,
-  "The Hindu · /opinion/editorial/feeder/default.rss": 4,
-  "The Business Standard · /bangladesh/rss.xml": 20,
-  "The Diplomat · /feed/": 1,
-  "The Daily Star · /news/bangladesh/rss.xml": 10,
-  "The Guardian · /profile/editorial/rss": 1,
-  "জাগো নিউজ · /rss/rss.xml": 100,
-  "ঢাকা পোস্ট · /rss/rss.xml": 20,
-  "The Business Standard · /economy/rss.xml": 7,
-  "The Daily Star · /opinion/editorial/rss.xml": 6
- },
+ "feeds": {},
  "notes": [
-  "259 stories from 21 feeds",
-  "chosen: 11 separate news events, 5 editorials",
-  "1 facts removed: শাকিব, নিশো থেকে সাবিলা, বছরজুড়ে আলোচনায় ছিলেন য",
-  "1 facts removed: Govt agencies owe Chattogram City Corporation Tk52",
-  "1 facts removed: বাংলাদেশ-মালদ্বীপ বদলে দিতে পারবে দক্ষিণ এশিয়ার ভূ",
-  "1 facts removed: Singapore, Kuwait hiring costs surge from Tk2 lakh",
-  "1 facts removed: Al Jazeera network banned from operating in Pakist",
-  "1 facts removed: সীমান্তে ‘কোনো পুশ ইন হবে না’: স্বরাষ্ট্রমন্ত্রী",
-  "1 facts removed: কেএনএফ এর হাতে জিম্মি তিন জনের মুক্তি মেলেনি তিন স",
-  "1 facts removed: How Europe’s security organisation narrowly avoide",
-  "1 facts removed: The Guardian view on facing the challenges of AI: ",
-  "1 facts removed: Lebanon on the brink: On the protests by Hezbollah",
-  "dropped (copied, thin or unsupported): Ties in turmoil: on India-Bangladesh ties",
-  "dropped (copied, thin or unsupported): Silent killer: On the Odisha asphyxiation deaths",
-  "quiz kept 12/12",
-  "issue ready: news 10, editorials 3, translation 10, words 15, quiz 12"
+  "today's issue is already here"
  ]
 }
