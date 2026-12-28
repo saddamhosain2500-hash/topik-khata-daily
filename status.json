@@ -1,43 +1,8 @@
 {
  "day": "2026-12-28",
  "model": "deepseek-v4-pro",
- "feeds": {
-  "bdnews24 · /": "ParseError: not well-formed (invalid token): line 34, column 84",
-  "The Daily Star · /business/rss.xml": 10,
-  "প্রথম আলো · /feed/": 61,
-  "BBC World · /news/world/rss.xml": 19,
-  "The Guardian · /world/rss": 33,
-  "Al Jazeera · /xml/rss/all.xml": 25,
-  "BBC বাংলা · /bengali/rss.xml": 9,
-  "DW · /rdf/rss-en-world": 3,
-  "NPR · /1004/rss.xml": 9,
-  "The Hindu · /news/international/feeder/default.rss": 51,
-  "France 24 · /en/rss": 24,
-  "UN News · /feed/subscribe/en/news/all/rss.xml": 3,
-  "The Diplomat · /feed/": 1,
-  "The Hindu · /opinion/editorial/feeder/default.rss": 4,
-  "The Guardian · /profile/editorial/rss": 2,
-  "The Business Standard · /top-news/rss.xml": 20,
-  "The Business Standard · /bangladesh/rss.xml": 20,
-  "The Business Standard · /economy/rss.xml": 13,
-  "ঢাকা পোস্ট · /rss/rss.xml": 20,
-  "The Daily Star · /opinion/editorial/rss.xml": 6,
-  "The Daily Star · /news/bangladesh/rss.xml": 10,
-  "জাগো নিউজ · /rss/rss.xml": 100
- },
+ "feeds": {},
  "notes": [
-  "256 stories from 21 feeds",
-  "chosen: 11 separate news events, 5 editorials",
-  "dropped (copied, thin or unsupported): বিআইআইএসএসে ইন্টার্ন নেওয়া হবে, মাসিক ভাতা ১০ হাজার",
-  "dropped (copied, thin or unsupported): Russia won't agree to a permanent ceasefire, Lavrov tells TA",
-  "1 facts removed: Heavy snowfall paralyses Indian-controlled Kashmir",
-  "1 facts removed: Dollar prices rise in formal, informal markets ami",
-  "1 facts removed: US asked Iran for direct talks, says senior Irania",
-  "dropped (copied, thin or unsupported): Serbia’s Saicic set to win presidential vote",
-  "1 facts removed: The Guardian view on gerontocracy: no shortage of ",
-  "dropped (copied, thin or unsupported): The Guardian view on facing the challenges of AI: time for a",
-  "dropped (copied, thin or unsupported): Hazardous dive: On safety regulations in mines in India",
-  "quiz kept 12/12",
-  "issue ready: news 8, editorials 3, translation 10, words 15, quiz 12"
+  "today's issue is already here"
  ]
 }
