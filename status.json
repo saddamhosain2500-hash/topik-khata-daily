@@ -1,46 +1,8 @@
 {
  "day": "2026-12-29",
  "model": "deepseek-v4-pro",
- "feeds": {
-  "The Business Standard · /top-news/rss.xml": 20,
-  "bdnews24 · /": "ParseError: not well-formed (invalid token): line 34, column 84",
-  "The Guardian · /world/rss": 31,
-  "প্রথম আলো · /feed/": 61,
-  "BBC World · /news/world/rss.xml": 16,
-  "Al Jazeera · /xml/rss/all.xml": 25,
-  "DW · /rdf/rss-en-world": 6,
-  "France 24 · /en/rss": 24,
-  "UN News · /feed/subscribe/en/news/all/rss.xml": 5,
-  "The Hindu · /news/international/feeder/default.rss": 60,
-  "The Hindu · /opinion/editorial/feeder/default.rss": 4,
-  "The Diplomat · /feed/": 11,
-  "জাগো নিউজ · /rss/rss.xml": 100,
-  "NPR · /1004/rss.xml": 10,
-  "The Guardian · /profile/editorial/rss": 3,
-  "BBC বাংলা · /bengali/rss.xml": 9,
-  "ঢাকা পোস্ট · /rss/rss.xml": 20,
-  "The Business Standard · /economy/rss.xml": 10,
-  "The Business Standard · /bangladesh/rss.xml": 20,
-  "The Daily Star · /business/rss.xml": 10,
-  "The Daily Star · /opinion/editorial/rss.xml": 6,
-  "The Daily Star · /news/bangladesh/rss.xml": 10
- },
+ "feeds": {},
  "notes": [
-  "271 stories from 21 feeds",
-  "chosen: 11 separate news events, 4 editorials",
-  "3 facts removed: Live: UN Security Council to hold emergency meetin",
-  "dropped (copied, thin or unsupported): Banks’ new No. 1 priority: Keeping hackers out, whatever it ",
-  "dropped (copied, thin or unsupported): Climate change linked to 19 of 24 extreme weather events in ",
-  "dropped (copied, thin or unsupported): ইসলামি উন্নয়ন ব্যাংকের বৃত্তি নিয়ে বিদেশে পড়াশোনা: কারিগরি শ",
-  "dropped (copied, thin or unsupported): ইনফ্রারেড রশ্মিতে অন্ধকারেও দেখা যায় কীভাবে",
-  "dropped (copied, thin or unsupported): Japan’s Record FY2027 Defense Budget Prioritizes ‘New Ways o",
-  "1 facts removed: Moon and sun set to offer spectacular celestial ev",
-  "2 facts removed: China Mobilizes National Data Infrastructure to Po",
-  "1 facts removed: Imperial arrogance: On the U.S. strikes on Cuba",
-  "1 facts removed: Hazardous dive: On safety regulations in mines in ",
-  "dropped (copied, thin or unsupported): Taken by storm: On Jammu and Kashmir and climate change",
-  "dropped (copied, thin or unsupported): The Guardian view on Trump and Cuba: this president is norma",
-  "quiz kept 12/12",
-  "issue ready: news 6, editorials 2, translation 10, words 15, quiz 12"
+  "today's issue is already here"
  ]
 }
