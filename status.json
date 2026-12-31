@@ -1,44 +1,8 @@
 {
  "day": "2026-12-31",
  "model": "deepseek-v4-pro",
- "feeds": {
-  "BBC World · /news/world/rss.xml": 28,
-  "The Business Standard · /top-news/rss.xml": 20,
-  "The Daily Star · /business/rss.xml": 10,
-  "The Guardian · /world/rss": 35,
-  "bdnews24 · /": "ParseError: not well-formed (invalid token): line 34, column 84",
-  "প্রথম আলো · /feed/": 59,
-  "Al Jazeera · /xml/rss/all.xml": 25,
-  "BBC বাংলা · /bengali/rss.xml": 8,
-  "The Hindu · /news/international/feeder/default.rss": 60,
-  "France 24 · /en/rss": 24,
-  "NPR · /1004/rss.xml": 9,
-  "The Business Standard · /economy/rss.xml": 10,
-  "UN News · /feed/subscribe/en/news/all/rss.xml": 4,
-  "The Diplomat · /feed/": 12,
-  "The Hindu · /opinion/editorial/feeder/default.rss": 6,
-  "The Guardian · /profile/editorial/rss": 4,
-  "জাগো নিউজ · /rss/rss.xml": 100,
-  "The Daily Star · /news/bangladesh/rss.xml": 10,
-  "ঢাকা পোস্ট · /rss/rss.xml": 20,
-  "The Business Standard · /bangladesh/rss.xml": 20,
-  "The Daily Star · /opinion/editorial/rss.xml": 6,
-  "DW · /rdf/rss-en-world": 7
- },
+ "feeds": {},
  "notes": [
-  "287 stories from 21 feeds",
-  "chosen: 11 separate news events, 5 editorials",
-  "1 facts removed: 'Weaker across all fronts': Economy ends 2026 with",
-  "dropped (copied, thin or unsupported): Trump signs legislation to ban Chinese cars from US market",
-  "dropped (copied, thin or unsupported): ইউক্রেন-রাশিয়ার মধ্যে দ্বিতীয় দফায় ৪৮ ঘণ্টার যুদ্ধবিরতি কা",
-  "1 facts removed: Israel killed one Palestinian every six hours in 2",
-  "dropped (copied, thin or unsupported): Global temperatures rise again as record-breaking El Niño wr",
-  "1 facts removed: The Guardian view on Trump and Cuba: this presiden",
-  "dropped (copied, thin or unsupported): The Guardian view on loneliness: we ignore the need for soci",
-  "dropped (copied, thin or unsupported): The Guardian view on Russia: an insecure Putin will rely mor",
-  "1 facts removed: Chill and fog: On the winter session of Parliament",
-  "1 facts removed: Imperial arrogance: On the U.S. strikes on Cuba",
-  "quiz kept 12/12",
-  "issue ready: news 8, editorials 3, translation 10, words 15, quiz 12"
+  "today's issue is already here"
  ]
 }
