@@ -1,8 +1,44 @@
 {
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "model": "deepseek-v4-pro",
- "feeds": {},
+ "feeds": {
+  "The Business Standard · /top-news/rss.xml": 20,
+  "bdnews24 · /": "ParseError: not well-formed (invalid token): line 34, column 84",
+  "প্রথম আলো · /feed/": 68,
+  "The Guardian · /world/rss": 38,
+  "DW · /rdf/rss-en-world": 5,
+  "Al Jazeera · /xml/rss/all.xml": 25,
+  "BBC বাংলা · /bengali/rss.xml": 8,
+  "জাগো নিউজ · /rss/rss.xml": 100,
+  "NPR · /1004/rss.xml": 5,
+  "The Hindu · /news/international/feeder/default.rss": 60,
+  "France 24 · /en/rss": 24,
+  "UN News · /feed/subscribe/en/news/all/rss.xml": 5,
+  "The Diplomat · /feed/": 18,
+  "The Guardian · /profile/editorial/rss": 3,
+  "The Hindu · /opinion/editorial/feeder/default.rss": 8,
+  "BBC World · /news/world/rss.xml": 24,
+  "The Daily Star · /business/rss.xml": 10,
+  "ঢাকা পোস্ট · /rss/rss.xml": 20,
+  "The Business Standard · /bangladesh/rss.xml": 20,
+  "The Business Standard · /economy/rss.xml": 10,
+  "The Daily Star · /opinion/editorial/rss.xml": 6,
+  "The Daily Star · /news/bangladesh/rss.xml": 10
+ },
  "notes": [
-  "today's issue is already here"
+  "284 stories from 21 feeds",
+  "chosen: 7 separate news events, 5 editorials",
+  "no usable text: জাগো নিউজ: ওরসে নাচ-গান নিয়ে বিরোধ, যুবককে কুপিয়ে হত্যা",
+  "2 facts removed: Bangladesh repays $150 for every $100 in foreign l",
+  "1 facts removed: Trump signs bill banning Chinese car sales in US u",
+  "1 facts removed: China vows countermeasures over U.S. law banning C",
+  "2 facts removed: US raises tariffs on Canadian autos from 25 to 35 ",
+  "1 facts removed: Imperial arrogance: On the U.S. strikes on Cuba",
+  "1 facts removed: Coming of age: on the three GST amendment Bills",
+  "1 facts removed: Chill and fog: On the winter session of Parliament",
+  "1 facts removed: Caught in drought: On Tamil Nadu’s declaration of ",
+  "dropped (copied, thin or unsupported): Back from the border: on Sheikh Hasina’s bid to return to Ba",
+  "quiz kept 12/12",
+  "issue ready: news 6, editorials 4, translation 10, words 15, quiz 12"
  ]
 }
